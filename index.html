@@ -3,26 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>贵州 9 天 8 晚旅游攻略 | 兰州出发</title>
+  <title>贵州 9 天详细旅游攻略 | 兰州出发</title>
   <style>
     :root {
       color-scheme: light;
       --ink: #17211f;
-      --muted: #5d6a66;
+      --muted: #5f6f69;
       --line: #d9e2de;
       --paper: #fbfcfa;
-      --panel: #ffffff;
+      --panel: #fff;
       --green: #27695c;
-      --green-2: #e6f1ed;
-      --gold: #b7791f;
-      --blue: #236192;
-      --red: #a33d32;
-      --shadow: 0 18px 45px rgba(27, 45, 40, 0.11);
+      --green-soft: #e7f2ee;
+      --blue: #235e87;
+      --gold: #a46c18;
+      --red: #a34035;
+      --shadow: 0 16px 38px rgba(27, 45, 40, .1);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -32,28 +30,21 @@
       line-height: 1.65;
     }
 
-    a {
-      color: var(--blue);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
 
     .page {
-      max-width: 1180px;
+      max-width: 1220px;
       margin: 0 auto;
       padding: 28px 22px 64px;
     }
 
     .hero {
-      min-height: 420px;
-      border-radius: 0;
+      min-height: 430px;
       padding: 58px 38px;
       color: #fff;
       background:
-        linear-gradient(90deg, rgba(16, 37, 33, 0.86), rgba(16, 37, 33, 0.36)),
+        linear-gradient(90deg, rgba(16, 37, 33, .88), rgba(16, 37, 33, .42)),
         url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=82") center/cover;
       display: flex;
       flex-direction: column;
@@ -61,49 +52,45 @@
       box-shadow: var(--shadow);
     }
 
-    .hero p {
-      max-width: 720px;
-      margin: 12px 0 0;
-      font-size: 18px;
-    }
-
     .eyebrow {
       margin: 0 0 12px;
-      font-weight: 700;
-      letter-spacing: 0;
-      text-transform: uppercase;
+      font-weight: 800;
       color: #f4d58d;
     }
 
     h1 {
       margin: 0;
-      max-width: 780px;
-      font-size: clamp(36px, 6vw, 68px);
-      line-height: 1.04;
+      max-width: 860px;
+      font-size: clamp(34px, 6vw, 66px);
+      line-height: 1.05;
       letter-spacing: 0;
+    }
+
+    .hero p {
+      max-width: 820px;
+      margin: 12px 0 0;
+      font-size: 18px;
     }
 
     h2 {
       margin: 0 0 18px;
       font-size: 28px;
       line-height: 1.25;
-      letter-spacing: 0;
     }
 
     h3 {
       margin: 0 0 8px;
       font-size: 18px;
       line-height: 1.35;
-      letter-spacing: 0;
     }
 
     .toolbar {
       position: sticky;
       top: 0;
       z-index: 10;
-      margin: 18px 0 28px;
+      margin: 18px 0 30px;
       padding: 12px;
-      background: rgba(251, 252, 250, 0.92);
+      background: rgba(251, 252, 250, .94);
       border: 1px solid var(--line);
       backdrop-filter: blur(12px);
       display: flex;
@@ -130,29 +117,18 @@
       border-color: var(--green);
     }
 
-    section {
-      margin: 42px 0;
-    }
+    section { margin: 42px 0; }
 
-    .grid {
-      display: grid;
-      gap: 16px;
-    }
-
-    .grid.cols-3 {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .grid.cols-2 {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
+    .grid { display: grid; gap: 16px; }
+    .cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
     .card {
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: 8px;
       padding: 18px;
-      box-shadow: 0 8px 24px rgba(31, 49, 44, 0.06);
+      box-shadow: 0 8px 24px rgba(31, 49, 44, .06);
     }
 
     .metric {
@@ -163,17 +139,39 @@
       line-height: 1.2;
     }
 
-    .muted {
-      color: var(--muted);
-    }
+    .muted { color: var(--muted); }
 
     .route {
       padding: 18px;
-      background: var(--green-2);
+      background: var(--green-soft);
       border: 1px solid #c8ddd5;
       border-radius: 8px;
-      font-weight: 700;
+      font-weight: 800;
     }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    th, td {
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #eef5f2;
+      color: #21332f;
+      white-space: nowrap;
+    }
+
+    tr:last-child td { border-bottom: 0; }
 
     .timeline {
       display: grid;
@@ -182,7 +180,7 @@
 
     .day {
       display: grid;
-      grid-template-columns: 88px 1fr 160px;
+      grid-template-columns: 82px 1fr 220px;
       gap: 18px;
       align-items: start;
       padding: 18px;
@@ -204,39 +202,11 @@
     }
 
     .stay {
-      padding: 8px 10px;
+      padding: 10px 12px;
       border-radius: 6px;
       background: #f4f7f5;
       color: var(--muted);
-      text-align: center;
       font-weight: 700;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      background: var(--panel);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      overflow: hidden;
-    }
-
-    th,
-    td {
-      padding: 13px 14px;
-      border-bottom: 1px solid var(--line);
-      text-align: left;
-      vertical-align: top;
-    }
-
-    th {
-      background: #eef5f2;
-      color: #21332f;
-      white-space: nowrap;
-    }
-
-    tr:last-child td {
-      border-bottom: 0;
     }
 
     .callout {
@@ -251,13 +221,12 @@
       background: #fff1ef;
     }
 
-    ul {
-      margin: 8px 0 0;
-      padding-left: 22px;
-    }
+    ul { margin: 8px 0 0; padding-left: 22px; }
+    li { margin: 6px 0; }
 
-    .checklist li {
-      margin: 8px 0;
+    .small {
+      font-size: 14px;
+      color: var(--muted);
     }
 
     .footer {
@@ -268,94 +237,49 @@
       font-size: 14px;
     }
 
-    @media (max-width: 820px) {
-      .page {
-        padding: 18px 14px 44px;
-      }
-
-      .hero {
-        min-height: 360px;
-        padding: 36px 22px;
-      }
-
-      .hero p {
-        font-size: 16px;
-      }
-
-      .grid.cols-3,
-      .grid.cols-2 {
-        grid-template-columns: 1fr;
-      }
-
-      .day {
-        grid-template-columns: 1fr;
-      }
-
-      .stay {
-        text-align: left;
-      }
-
-      .toolbar {
-        position: static;
-      }
-
-      table {
-        display: block;
-        overflow-x: auto;
-      }
+    @media (max-width: 880px) {
+      .page { padding: 18px 14px 44px; }
+      .hero { min-height: 360px; padding: 36px 22px; }
+      .hero p { font-size: 16px; }
+      .cols-2, .cols-3 { grid-template-columns: 1fr; }
+      .day { grid-template-columns: 1fr; }
+      .toolbar { position: static; }
+      table { display: block; overflow-x: auto; }
     }
 
     @media print {
-      body {
-        background: #fff;
-      }
-
-      .page {
-        max-width: none;
-        padding: 0;
-      }
-
-      .hero,
-      .toolbar,
-      .card,
-      .day,
-      table {
-        box-shadow: none;
-      }
-
-      .toolbar {
-        display: none;
-      }
-
+      body { background: #fff; }
+      .page { max-width: none; padding: 0; }
+      .toolbar { display: none; }
       .hero {
         min-height: auto;
         color: #111;
         background: #fff;
         border-bottom: 2px solid #111;
         padding: 0 0 18px;
+        box-shadow: none;
       }
-
-      section {
-        break-inside: avoid;
-      }
+      .card, .day, table { box-shadow: none; }
+      section { break-inside: avoid; }
     }
   </style>
 </head>
 <body>
   <main class="page">
     <header class="hero">
-      <p class="eyebrow">兰州出发 · 5 人 · 3 男 2 女 · 9 天 8 晚</p>
-      <h1>贵州深度旅游攻略</h1>
-      <p>黄果树瀑布、荔波小七孔、肇兴侗寨、西江千户苗寨、镇远古城、梵净山串联，住宿按每晚人均不超过 150 元控制。</p>
+      <p class="eyebrow">兰州出发 · 3 男 2 女 · 9 天 8 晚 · 民宿优先</p>
+      <h1>贵州 9 天详细旅游攻略</h1>
+      <p>覆盖黄果树、荔波小七孔、肇兴侗寨、西江千户苗寨、镇远古城、梵净山。住宿按每晚人均不超过 150 元控制，交通、餐饮、预约和发布检查都写清楚。</p>
     </header>
 
     <nav class="toolbar" aria-label="页面导航">
       <a href="#overview">概览</a>
-      <a href="#route">路线</a>
+      <a href="#traffic">交通</a>
       <a href="#daily">每日安排</a>
-      <a href="#stay">住宿</a>
-      <a href="#budget">预算</a>
+      <a href="#stays">民宿</a>
+      <a href="#food">美食</a>
       <a href="#booking">预约</a>
+      <a href="#publish">发布</a>
       <button type="button" onclick="window.print()">打印 / 另存 PDF</button>
     </nav>
 
@@ -364,254 +288,252 @@
       <div class="grid cols-3">
         <div class="card">
           <span class="metric">9 天 8 晚</span>
-          <p class="muted">节奏中等偏充实，核心景区基本覆盖。</p>
+          <p class="muted">节奏中等偏充实，适合第一次系统玩贵州。</p>
         </div>
         <div class="card">
-          <span class="metric">5 人出行</span>
-          <p class="muted">建议 7 座商务车包车为主，减少换乘和拖行李。</p>
+          <span class="metric">5 人同行</span>
+          <p class="muted">3 男 2 女，建议民宿房型为三人间 + 双床房。</p>
         </div>
         <div class="card">
           <span class="metric">≤ 750 元/晚</span>
-          <p class="muted">按 5 人住宿总房费控制，优先双床房 + 三人间/家庭房。</p>
+          <p class="muted">住宿总价控制在 5 人每晚 750 元以内。</p>
         </div>
+      </div>
+      <p class="route">兰州 → 贵阳 → 黄果树 → 荔波小七孔 → 肇兴侗寨 → 西江千户苗寨 → 镇远古城 → 梵净山 → 铜仁/贵阳返兰州</p>
+      <div class="callout warning">
+        <strong>说明：</strong>民宿价格、电话、航班和车次会随日期变化。本文给出可执行路线和公开页面入口，实际出行前请在携程、美团/大众点评、12306 和景区官方预约页二次确认。
       </div>
     </section>
 
-    <section id="route">
-      <h2>推荐路线</h2>
-      <p class="route">兰州 → 贵阳 → 黄果树 → 荔波小七孔 → 肇兴侗寨 → 西江千户苗寨 → 镇远古城 → 梵净山 → 铜仁/贵阳返程</p>
+    <section id="traffic">
+      <h2>交通方案</h2>
       <div class="grid cols-2">
         <div class="card">
-          <h3>大交通</h3>
-          <p>优先选择 <strong>兰州中川机场 LHW → 贵阳龙洞堡机场 KWE</strong>。如果 D9 想少折返，可查铜仁凤凰机场或铜仁高铁中转返兰州；航班衔接不稳时，D9 晚住铜仁或贵阳，D10 返程更从容。</p>
+          <h3>兰州 → 贵阳</h3>
+          <p>优先飞机：兰州中川机场 T3 → 贵阳龙洞堡机场。公开航班中常见直飞约 2 小时左右，具体日期以航司、携程、飞猪或航旅纵横为准。</p>
+          <ul>
+            <li>出发地：兰州市区 → 兰州中川机场，建议提前 2.5-3 小时从市区出发。</li>
+            <li>到达地：贵阳龙洞堡机场 → 喷水池/甲秀楼，打车约 35-55 分钟，或地铁换乘。</li>
+            <li>备选：兰州西 → 贵阳北高铁耗时较长，不推荐 9 天行程使用。</li>
+          </ul>
         </div>
         <div class="card">
-          <h3>贵州境内交通</h3>
-          <p>5 人建议包 7 座商务车 6-7 天，覆盖黄果树、荔波、肇兴、西江、镇远、梵净山。预算不限时，包车比频繁高铁和景区接驳更省时间。</p>
+          <h3>贵州境内</h3>
+          <p>5 人预算不限，建议从 D2 到 D9 包 7 座商务车。若想省一部分，贵阳到安顺、安顺到荔波可用高铁，其余景区之间包车更省心。</p>
+          <ul>
+            <li>高铁段：贵阳北 → 安顺西约 20-35 分钟。</li>
+            <li>高铁段：安顺西 → 荔波约 2-2.5 小时，具体看当天车次。</li>
+            <li>接驳段：荔波站/从江站/凯里南站到景区仍需打车或包车。</li>
+          </ul>
         </div>
       </div>
+      <table>
+        <thead>
+          <tr>
+            <th>日期</th>
+            <th>出发地</th>
+            <th>目的地</th>
+            <th>建议时间</th>
+            <th>方式</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>D1</td><td>兰州中川机场</td><td>贵阳龙洞堡机场</td><td>上午或中午抵达最佳</td><td>飞机</td></tr>
+          <tr><td>D2</td><td>贵阳住宿地</td><td>黄果树游客中心</td><td>07:30 前出发</td><td>包车或高铁 + 打车</td></tr>
+          <tr><td>D3</td><td>黄果树/安顺</td><td>荔波县城</td><td>09:00-13:00 出发</td><td>高铁或包车</td></tr>
+          <tr><td>D5</td><td>荔波</td><td>肇兴侗寨</td><td>08:30-10:00 出发</td><td>包车，或高铁到从江再接驳</td></tr>
+          <tr><td>D6</td><td>肇兴侗寨</td><td>西江千户苗寨</td><td>13:00 前离开肇兴</td><td>包车</td></tr>
+          <tr><td>D7</td><td>西江千户苗寨</td><td>镇远古城</td><td>午后出发</td><td>包车或凯里转车</td></tr>
+          <tr><td>D8</td><td>镇远古城</td><td>梵净山东门/江口</td><td>上午出发</td><td>包车</td></tr>
+          <tr><td>D9</td><td>梵净山</td><td>铜仁/贵阳机场</td><td>14:00 后下山</td><td>包车 + 飞机/高铁</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <section id="daily">
-      <h2>每日安排</h2>
+      <h2>每日详细安排</h2>
       <div class="timeline">
         <article class="day">
           <div><span class="badge">D1</span></div>
           <div>
-            <h3>兰州飞贵阳，城市适应</h3>
-            <p>抵达后安排轻松市区线：甲秀楼、翠微园、青云市集或民生路。晚餐可选酸汤牛肉、丝娃娃、豆米火锅。</p>
+            <h3>兰州飞贵阳，市区适应</h3>
+            <p>抵达贵阳后入住喷水池、甲秀楼或大十字附近。下午甲秀楼、翠微园，晚上青云市集或民生路。第一天不安排长途，主要适应天气和集合物资。</p>
+            <p><strong>吃：</strong>酸汤牛肉、丝娃娃、豆米火锅、肠旺面。</p>
           </div>
-          <div class="stay">住贵阳</div>
+          <div class="stay">住贵阳：喷水池/甲秀楼/大十字</div>
         </article>
 
         <article class="day">
           <div><span class="badge">D2</span></div>
           <div>
             <h3>贵阳 → 黄果树瀑布</h3>
-            <p>早出发，游览大瀑布、水帘洞、天星桥下半程、陡坡塘。体力一般可买扶梯。景区较大，穿防滑鞋并准备一次性雨衣。</p>
+            <p>早出发进入黄果树景区，顺序建议大瀑布、水帘洞、天星桥下半程、陡坡塘。穿防滑鞋，准备雨衣。景区内部观光车必需，扶梯按体力购买。</p>
+            <p><strong>交通：</strong>包车约 2-2.5 小时；或贵阳北到安顺西高铁，再打车到游客中心。</p>
           </div>
-          <div class="stay">住安顺/黄果树</div>
+          <div class="stay">住黄果树游客中心附近或安顺</div>
         </article>
 
         <article class="day">
           <div><span class="badge">D3</span></div>
           <div>
-            <h3>黄果树 → 荔波</h3>
-            <p>车程约 4.5-5.5 小时。下午抵达荔波县城，安排美食和休整，不建议当天硬进小七孔。</p>
+            <h3>黄果树/安顺 → 荔波</h3>
+            <p>上午转场到荔波，下午逛荔波县城，吃豆花烤鱼或瑶家土菜。不要当天硬进小七孔，避免赶路影响第二天体验。</p>
+            <p><strong>交通：</strong>安顺西到荔波可查 12306 当日车次；包车约 4.5-5.5 小时。</p>
           </div>
-          <div class="stay">住荔波</div>
+          <div class="stay">住荔波县城或小七孔东门</div>
         </article>
 
         <article class="day">
           <div><span class="badge">D4</span></div>
           <div>
             <h3>荔波小七孔一日</h3>
-            <p>重点看卧龙潭、翠谷瀑布、水上森林、拉雅瀑布、小七孔古桥。建议选早场，按景区调度从西门或东门进入。</p>
+            <p>早场入园，重点卧龙潭、翠谷瀑布、水上森林、拉雅瀑布、小七孔古桥。雨后水色更好，但步道湿滑。</p>
+            <p><strong>建议：</strong>如果住县城，提前约民宿接送或打车到景区门口。</p>
           </div>
-          <div class="stay">住荔波</div>
+          <div class="stay">继续住荔波</div>
         </article>
 
         <article class="day">
           <div><span class="badge">D5</span></div>
           <div>
             <h3>荔波 → 肇兴侗寨</h3>
-            <p>下午进寨，逛鼓楼群、风雨桥和寨内巷道。晚上如有演出，可看侗族大歌；不赶景点，重点感受夜景。</p>
+            <p>上午出发，下午进入肇兴侗寨。逛鼓楼群、风雨桥和主街，晚上看夜景或侗族大歌。肇兴比西江安静，适合住一晚。</p>
+            <p><strong>交通：</strong>包车最省心；公共交通可到从江站，再接驳到寨门。</p>
           </div>
-          <div class="stay">住肇兴</div>
+          <div class="stay">住肇兴侗寨内</div>
         </article>
 
         <article class="day">
           <div><span class="badge">D6</span></div>
           <div>
-            <h3>肇兴 → 堂安梯田 → 西江千户苗寨</h3>
-            <p>上午去堂安梯田，天气好时很出片。下午到西江，傍晚上观景台看万家灯火，行李多可让客栈协助接送。</p>
+            <h3>堂安梯田 → 西江千户苗寨</h3>
+            <p>上午去堂安梯田，天气好时很值得。午后前往西江，傍晚上观景台看夜景。西江坡路多，入住前问民宿能否接送行李。</p>
+            <p><strong>吃：</strong>苗家酸汤鱼、长桌宴、米酒、黑毛猪肉。</p>
           </div>
-          <div class="stay">住西江</div>
+          <div class="stay">住西江：北门/半山/观景台附近</div>
         </article>
 
         <article class="day">
           <div><span class="badge">D7</span></div>
           <div>
             <h3>西江 → 镇远古城</h3>
-            <p>上午在苗寨慢逛，避开正午人流。下午前往镇远，晚上沿舞阳河看夜景，晚餐推荐豆花烤鱼、酸汤鱼。</p>
+            <p>上午在西江慢逛，午后去镇远。晚上沿舞阳河看夜景，吃豆花烤鱼。镇远节奏慢，适合洗衣休整。</p>
+            <p><strong>交通：</strong>包车约 3.5-4.5 小时；公共交通需凯里中转。</p>
           </div>
-          <div class="stay">住镇远</div>
+          <div class="stay">住镇远古城或舞阳河边</div>
         </article>
 
         <article class="day">
           <div><span class="badge">D8</span></div>
           <div>
             <h3>镇远 → 梵净山脚</h3>
-            <p>前往江口或寨沙侗寨入住，下午休整。确认次日梵净山东门早场票、索道票和天气，提前备好身份证。</p>
+            <p>上午前往江口或寨沙侗寨，下午休整，提前确认梵净山票、索道、天气和入园时段。晚上早点睡，第二天早进山。</p>
+            <p><strong>提示：</strong>梵净山天气变化快，红云金顶可能因雷雨大风临时关闭。</p>
           </div>
-          <div class="stay">住江口/寨沙</div>
+          <div class="stay">住江口/梵净山东门附近</div>
         </article>
 
         <article class="day">
           <div><span class="badge">D9</span></div>
           <div>
-            <h3>梵净山 → 铜仁/贵阳返程</h3>
-            <p>早进景区，优先索道上山，游蘑菇石、红云金顶。遇雨雾或雷电，金顶可能临时管控。晚上从铜仁中转返程，或回贵阳次日返兰州。</p>
+            <h3>梵净山 → 返程</h3>
+            <p>东门早场入园，索道上山，游蘑菇石、老金顶或红云金顶。下午下山后去铜仁或贵阳返兰州；航班衔接紧张时建议 D9 晚住铜仁/贵阳，D10 返程。</p>
           </div>
-          <div class="stay">返程/住铜仁</div>
+          <div class="stay">返程或住铜仁/贵阳</div>
         </article>
       </div>
     </section>
 
-    <section id="stay">
-      <h2>住宿策略</h2>
+    <section id="stays">
+      <h2>民宿与住宿备选</h2>
       <table>
         <thead>
           <tr>
             <th>地点</th>
-            <th>推荐区域</th>
-            <th>订房建议</th>
+            <th>民宿/住宿</th>
+            <th>地址/位置</th>
+            <th>网页</th>
+            <th>电话</th>
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td>贵阳</td>
-            <td>喷水池、甲秀楼、贵阳北站</td>
-            <td>商务酒店更稳，次日出城方便。</td>
-          </tr>
-          <tr>
-            <td>黄果树/安顺</td>
-            <td>黄果树游客中心附近或安顺市区</td>
-            <td>景区旁节省时间，安顺市区性价比更高。</td>
-          </tr>
-          <tr>
-            <td>荔波</td>
-            <td>荔波县城</td>
-            <td>吃饭方便，价格通常比景区门口好控。</td>
-          </tr>
-          <tr>
-            <td>肇兴</td>
-            <td>寨内主街外侧</td>
-            <td>木楼隔音一般，优先看近期评价。</td>
-          </tr>
-          <tr>
-            <td>西江</td>
-            <td>北门、半山、观景台附近</td>
-            <td>景观房可能超预算，普通客栈更稳。</td>
-          </tr>
-          <tr>
-            <td>镇远</td>
-            <td>舞阳河边或古城外沿</td>
-            <td>河景房贵，普通房更符合 150 元/人上限。</td>
-          </tr>
-          <tr>
-            <td>江口/寨沙</td>
-            <td>梵净山东门附近</td>
-            <td>为早场入园，优先住近景区入口。</td>
-          </tr>
+          <tr><td>贵阳</td><td>至上电竞民宿 贵阳喷水池店</td><td>云岩区陕西路 23 号 B 栋 2 层</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/94105785.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>贵阳</td><td>贵阳喷水池美福美仑酒店</td><td>云岩区瑞金北路 150 号</td><td><a href="https://m.huazhu.com/Hotel/Detail/9008076" target="_blank" rel="noreferrer">华住页</a></td><td>0851-88151666</td></tr>
+          <tr><td>黄果树</td><td>麓鸣涧民宿 黄果树游客中心店</td><td>镇宁黄果树镇大三新村石新组 30 号</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/130700346.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>黄果树</td><td>黄果树云墟民宿 游客中心店</td><td>黄果树景区正门游客中心附近</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/130069032.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>荔波</td><td>七月小筑民宿 小七孔东门店</td><td>小七孔东门附近</td><td><a href="https://hotel.eztravel.com.tw/detail-libo-1708-116988733/july-xiaozhu-homestay-libo-xiaoqikong-east-gate-branch/" target="_blank" rel="noreferrer">预订页</a></td><td>平台内拨打</td></tr>
+          <tr><td>荔波</td><td>瑶池小七孔民宿</td><td>瑶山古寨内，距小七孔东门约 5 公里</td><td><a href="https://www.chinaholiday.com/big5/city_5849/596453.html" target="_blank" rel="noreferrer">酒店页</a></td><td>平台内拨打</td></tr>
+          <tr><td>肇兴</td><td>肇兴侗寨多一个枕头民宿</td><td>肇兴侗寨内，近观景台/主街</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/119851739.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>肇兴</td><td>古歌秘境民宿</td><td>黎平肇兴镇肇兴侗寨内，南门以南约 500 米</td><td><a href="https://hotel.eztravel.com.tw/detail-liping-3852-73295977/the-guge-fairyland-resort/" target="_blank" rel="noreferrer">预订页</a></td><td>平台内拨打</td></tr>
+          <tr><td>西江</td><td>西江悦观景民宿 博物馆店</td><td>雷山西江镇羊排村，思雨便利店东 60 米</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/129740703.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>西江</td><td>山里有喵观景民宿</td><td>雷山西江镇东引村三组，苗族博物馆东北 150 米</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/130242267.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>镇远</td><td>梦溪民宿 镇远古城店</td><td>镇远县舞阳镇顺城社区铁溪街 33 号</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/65113338.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>镇远</td><td>云轩民宿 镇远古城店</td><td>镇远县新中街新大桥西北约 50 米</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/126901846.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>梵净山</td><td>江口梵行民宿 梵净山公园店</td><td>江口环城西路 16 号</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/48668940.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
+          <tr><td>梵净山</td><td>梵净山云与溪野舍全景民宿</td><td>江口太平镇梵净山村梦幻江边附近</td><td><a href="https://m.ctrip.com/html5/hotel/hoteldetail/123471131.html" target="_blank" rel="noreferrer">携程页</a></td><td>平台内拨打</td></tr>
         </tbody>
       </table>
-      <div class="callout">
-        <strong>订房组合：</strong>每晚按 5 人总房费不超过 750 元控制，优先订 1 间三人间/家庭房 + 1 间双床房；旺季景区房价波动大，先锁可退房。
-      </div>
+      <p class="small">订房建议：先锁可免费取消房源；下单前电话确认 5 人入住政策、房型、是否可接送行李、是否靠近寨门/景区接驳点。</p>
     </section>
 
-    <section id="budget">
-      <h2>费用预估</h2>
+    <section id="food">
+      <h2>特色美食与大众点评入口</h2>
       <table>
         <thead>
           <tr>
-            <th>项目</th>
-            <th>5 人合计参考</th>
-            <th>说明</th>
+            <th>地点</th>
+            <th>必吃</th>
+            <th>大众点评入口</th>
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td>住宿 8 晚</td>
-            <td>4000-6000 元</td>
-            <td>按每晚 500-750 元控制。</td>
-          </tr>
-          <tr>
-            <td>贵州境内包车</td>
-            <td>5500-8000 元</td>
-            <td>7 座商务车 6-7 天，价格随季节和车型浮动。</td>
-          </tr>
-          <tr>
-            <td>门票/观光车/索道</td>
-            <td>3500-5500 元</td>
-            <td>黄果树、小七孔、西江、梵净山为重点成本。</td>
-          </tr>
-          <tr>
-            <td>餐饮</td>
-            <td>4500-7000 元</td>
-            <td>5 人合餐较划算，可适当升级特色餐。</td>
-          </tr>
-          <tr>
-            <td>零散交通</td>
-            <td>800-1500 元</td>
-            <td>市内打车、景区外接驳、行李接送等。</td>
-          </tr>
+          <tr><td>贵阳</td><td>酸汤牛肉、丝娃娃、豆米火锅、肠旺面、烙锅</td><td><a href="https://www.dianping.com/search/keyword/258/0_%E9%85%B8%E6%B1%A4%E7%89%9B%E8%82%89" target="_blank" rel="noreferrer">搜“贵阳 酸汤牛肉”</a>；<a href="https://www.dianping.com/search/keyword/258/0_%E4%B8%9D%E5%A8%83%E5%A8%83" target="_blank" rel="noreferrer">搜“贵阳 丝娃娃”</a></td></tr>
+          <tr><td>安顺/黄果树</td><td>夺夺粉、裹卷、酸汤鱼、青椒鱼</td><td><a href="https://www.dianping.com/search/keyword/522/0_%E9%BB%84%E6%9E%9C%E6%A0%91%20%E9%85%B8%E6%B1%A4%E9%B1%BC" target="_blank" rel="noreferrer">搜“黄果树 酸汤鱼”</a></td></tr>
+          <tr><td>荔波</td><td>豆花烤鱼、现切牛肉、杨梅汤、瑶家土菜</td><td><a href="https://www.dianping.com/search/keyword/522/0_%E8%8D%94%E6%B3%A2%20%E8%B1%86%E8%8A%B1%E7%83%A4%E9%B1%BC" target="_blank" rel="noreferrer">搜“荔波 豆花烤鱼”</a></td></tr>
+          <tr><td>肇兴</td><td>酸汤鱼、牛瘪火锅、侗家腌鱼、糯米饭</td><td><a href="https://www.dianping.com/search/keyword/522/0_%E8%82%87%E5%85%B4%E4%BE%97%E5%AF%A8%20%E9%85%B8%E6%B1%A4%E9%B1%BC" target="_blank" rel="noreferrer">搜“肇兴侗寨 酸汤鱼”</a></td></tr>
+          <tr><td>西江</td><td>苗家酸汤鱼、长桌宴、黑毛猪肉、米酒</td><td><a href="https://www.dianping.com/search/keyword/522/0_%E8%A5%BF%E6%B1%9F%E5%8D%83%E6%88%B7%E8%8B%97%E5%AF%A8%20%E9%95%BF%E6%A1%8C%E5%AE%B4" target="_blank" rel="noreferrer">搜“西江千户苗寨 长桌宴”</a></td></tr>
+          <tr><td>镇远</td><td>豆花烤鱼、酸汤鱼、米豆腐</td><td><a href="https://www.dianping.com/shop/l9wBDE9bLg9X5B8P/photos/tag-%E8%8F%9C-%E9%A6%99%E8%BE%A3%E8%B1%86%E8%8A%B1%E7%83%A4%E9%B1%BC" target="_blank" rel="noreferrer">二郎鱼坊豆花烤鱼</a>；<a href="https://www.dianping.com/search/keyword/522/0_%E9%95%87%E8%BF%9C%20%E8%B1%86%E8%8A%B1%E7%83%A4%E9%B1%BC" target="_blank" rel="noreferrer">搜“镇远 豆花烤鱼”</a></td></tr>
+          <tr><td>梵净山/江口</td><td>江口米豆腐、角角鱼、农家腊肉</td><td><a href="https://www.dianping.com/search/keyword/522/0_%E6%B1%9F%E5%8F%A3%20%E6%A2%B5%E5%87%80%E5%B1%B1%20%E7%BE%8E%E9%A3%9F" target="_blank" rel="noreferrer">搜“江口 梵净山 美食”</a></td></tr>
         </tbody>
       </table>
-      <p class="muted">不含兰州往返贵州大交通。预算不限时，优先把钱花在包车、早场票、索道、少换乘和位置合适的住宿上。</p>
     </section>
 
     <section id="booking">
-      <h2>预约与风险提醒</h2>
+      <h2>预约、预算与风险</h2>
       <div class="grid cols-2">
         <div class="card">
-          <h3>提前预约清单</h3>
-          <ul class="checklist">
-            <li>黄果树：旺季提前预约，水帘洞可能需要单独时段或现场排队。</li>
-            <li>荔波小七孔：实名分时预约，建议早场。</li>
-            <li>梵净山：全程最关键，优先抢东门早场和索道。</li>
-            <li>西江千户苗寨：提前看官方公告、预约人数和停车信息。</li>
+          <h3>预约清单</h3>
+          <ul>
+            <li>黄果树：提前预约门票、观光车，旺季水帘洞可能排队或限流。</li>
+            <li>小七孔：实名分时预约，尽量早场入园。</li>
+            <li>西江：提前看景区公告、停车和演出信息。</li>
+            <li>梵净山：最关键，提前抢东门早场和索道。</li>
           </ul>
         </div>
         <div class="card">
-          <h3>出行准备</h3>
-          <ul class="checklist">
-            <li>证件：所有人身份证随身带，景区实名核验常用。</li>
-            <li>装备：防滑鞋、轻雨衣、防晒、充电宝、薄外套。</li>
-            <li>天气：贵州多雨，梵净山遇雷雨大风可能管控金顶。</li>
-            <li>行李：寨子石板路和坡路多，尽量用小箱或背包。</li>
+          <h3>预算粗算</h3>
+          <ul>
+            <li>住宿 8 晚：约 4000-6000 元。</li>
+            <li>境内包车 6-7 天：约 5500-8500 元。</li>
+            <li>门票/观光车/索道：约 4000-6000 元。</li>
+            <li>餐饮：约 5000-8000 元。</li>
           </ul>
         </div>
       </div>
       <div class="callout warning">
-        <strong>关键风险：</strong>梵净山和小七孔受天气影响明显。建议 D8 晚上再次确认天气和景区公告，必要时把 D8-D9 调整为镇远深度游或铜仁市区休闲。
+        <strong>最大风险：</strong>梵净山、小七孔受天气影响明显。雨雾、雷电、大风可能导致金顶或部分步道临时管控。D8 晚务必看天气和景区公告。
       </div>
     </section>
 
-    <section>
-      <h2>官方信息入口</h2>
-      <ul>
-        <li><a href="https://www.xjqhmz.com/" target="_blank" rel="noreferrer">西江千户苗寨官网</a></li>
-        <li><a href="https://fanjingshan.gz.cn/" target="_blank" rel="noreferrer">梵净山旅游区官网</a></li>
-        <li><a href="https://fanjingshan.gz.cn/?page_id=1188" target="_blank" rel="noreferrer">梵净山购票须知</a></li>
-        <li><a href="https://gy.bendibao.com/tour/2024828/73189.shtm" target="_blank" rel="noreferrer">黄果树门票信息参考</a></li>
-        <li><a href="https://gy.bendibao.com/tour/2023417/65383.shtm" target="_blank" rel="noreferrer">荔波小七孔预约信息参考</a></li>
-      </ul>
+    <section id="publish">
+      <h2>发布说明</h2>
+      <p>此文件已同步覆盖为 GitHub Pages 默认首页 `index.html`。若仓库 `yzh7542/guizhou` 已开启 Pages，更新根目录 `index.html` 后外链仍为：</p>
+      <p class="route"><a href="https://yzh7542.github.io/guizhou/" target="_blank" rel="noreferrer">https://yzh7542.github.io/guizhou/</a></p>
+      <p>以后生成 HTML 报告，按项目内 <strong>发布.md</strong> 流程操作。</p>
     </section>
 
     <footer class="footer">
-      <p>生成日期：2026-07-03。门票、开放时间、交通和住宿价格会随季节变化，出发前请以景区官方公告和实际购票页面为准。</p>
+      <p>生成日期：2026-07-04。民宿、电话、房价、航班、高铁车次、门票政策和餐厅营业状态会变化，实际出发前请以官方平台、预订平台和商家页面为准。</p>
     </footer>
   </main>
 </body>
